@@ -1,0 +1,21 @@
+Algoritmo "Concluir tarefa"
+TaskFlow — Etapa 01
+
+// Variaveis
+//   nome: nome da tarefa a concluir (texto)
+//   tarefas: lista de tarefas
+
+INICIO
+    // 1. Identificar a tarefa
+    ESCREVER "Nome da tarefa a concluir:"
+    LER nome
+
+    // 2. Verificar se a tarefa existe na lista
+    SE nome ESTA EM tarefas ENTAO
+        // 3. Alterar o estado da tarefa para concluida
+        ALTERAR estado da tarefa PARA "concluida"
+        ESCREVER "Tarefa concluida."
+    SENAO
+        ESCREVER "Tarefa nao encontrada."
+    FIM-SE
+FIM

@@ -1,0 +1,24 @@
+Algoritmo "Adicionar tarefa"
+TaskFlow — Etapa 01
+
+// Variaveis
+//   nome: nome da tarefa (texto)
+//   tarefas: lista de tarefas
+
+INICIO
+    // 1. Ler o nome da tarefa
+    ESCREVER "Nome da tarefa:"
+    LER nome
+
+    // 2. Verificar se o nome foi preenchido
+    ENQUANTO nome = "" FAZER
+        ESCREVER "O nome da tarefa nao foi preenchido."
+        ESCREVER "Nome da tarefa:"
+        LER nome
+    FIM-ENQUANTO
+
+    // 3. Adicionar a tarefa a lista
+    ADICIONAR nome A tarefas
+
+    ESCREVER "Tarefa adicionada a lista."
+FIM
