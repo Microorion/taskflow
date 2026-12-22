@@ -1,0 +1,1 @@
+// O JavaScript será preenchido na Etapa 4, no módulo de JavaScript.

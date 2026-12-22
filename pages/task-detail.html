@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow — Detalhe da Tarefa</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header>
+    <p><strong>TaskFlow</strong></p>
+    <nav aria-label="Principal">
+      <a href="../index.html">Início</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="tasks.html">Tarefas</a>
+      <a href="task-form.html">Nova Tarefa</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+      <h1>Preparar apresentação do projeto</h1>
+      <p>Preparar os diapositivos e rever o guião da apresentação do projeto TaskFlow.</p>
+      <section>
+        <h2>Detalhes</h2>
+        <dl>
+          <dt>Estado</dt>
+          <dd>Em curso</dd>
+          <dt>Prioridade</dt>
+          <dd>Alta</dd>
+          <dt>Prazo</dt>
+          <dd><time datetime="2026-12-23">23 de dezembro de 2026</time></dd>
+          <dt>Categoria</dt>
+          <dd>Estudos</dd>
+          <dt>Responsável</dt>
+          <dd>Carlos</dd>
+        </dl>
+      </section>
+      <p>
+        <a href="task-form.html">Editar</a>
+        <button type="button">Eliminar</button>
+        <a href="tasks.html">Voltar</a>
+      </p>
+    </article>
+    <section>
+      <h2>Comentários</h2>
+      <article>
+        <h3>Ana</h3>
+        <p>A estrutura da apresentação está clara. Falta rever o último diapositivo.</p>
+      </article>
+      <article>
+        <h3>Carlos</h3>
+        <p>Vou rever o último diapositivo hoje e atualizar a tarefa.</p>
+      </article>
+      <form method="post" action="#">
+        <p>
+          <label for="comentario">Novo comentário</label>
+          <textarea id="comentario" name="comentario" rows="4" required></textarea>
+        </p>
+        <button type="submit">Comentar</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 TaskFlow. Projeto de aprendizagem.</p>
+    <nav aria-label="Rodapé">
+      <a href="#">Privacidade</a>
+      <a href="#">Termos</a>
+      <a href="#">Contactos</a>
+    </nav>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

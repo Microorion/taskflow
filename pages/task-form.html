@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow — Nova Tarefa</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header>
+    <p><strong>TaskFlow</strong></p>
+    <nav aria-label="Principal">
+      <a href="../index.html">Início</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="tasks.html">Tarefas</a>
+      <a href="task-form.html">Nova Tarefa</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Nova tarefa</h1>
+    <section>
+      <h2>Dados da tarefa</h2>
+      <form method="post" action="#">
+        <p>
+          <label for="titulo">Título</label>
+          <input id="titulo" name="titulo" type="text" required>
+        </p>
+        <p>
+          <label for="descricao">Descrição</label>
+          <textarea id="descricao" name="descricao" rows="5"></textarea>
+        </p>
+        <p>
+          <label for="prioridade">Prioridade</label>
+          <select id="prioridade" name="prioridade">
+            <option value="baixa">Baixa</option>
+            <option value="media">Média</option>
+            <option value="alta">Alta</option>
+          </select>
+        </p>
+        <p>
+          <label for="estado">Estado</label>
+          <select id="estado" name="estado">
+            <option value="pendente">Pendente</option>
+            <option value="em-curso">Em curso</option>
+            <option value="concluida">Concluída</option>
+          </select>
+        </p>
+        <p>
+          <label for="data-limite">Data limite</label>
+          <input id="data-limite" name="data-limite" type="date">
+        </p>
+        <p>
+          <label for="categoria">Categoria</label>
+          <select id="categoria" name="categoria">
+            <option value="trabalho">Trabalho</option>
+            <option value="estudos">Estudos</option>
+            <option value="pessoal">Pessoal</option>
+          </select>
+        </p>
+        <p>
+          <label for="responsavel">Responsável</label>
+          <input id="responsavel" name="responsavel" type="email" autocomplete="email">
+        </p>
+        <fieldset>
+          <legend>Etiquetas</legend>
+          <p>
+            <input id="etiqueta-urgente" name="etiquetas" type="checkbox" value="urgente">
+            <label for="etiqueta-urgente">Urgente</label>
+          </p>
+          <p>
+            <input id="etiqueta-revisao" name="etiquetas" type="checkbox" value="revisao">
+            <label for="etiqueta-revisao">Revisão</label>
+          </p>
+          <p>
+            <input id="etiqueta-equipa" name="etiquetas" type="checkbox" value="equipa">
+            <label for="etiqueta-equipa">Equipa</label>
+          </p>
+        </fieldset>
+        <p>
+          <button type="submit">Guardar</button>
+          <button type="reset">Cancelar</button>
+        </p>
+      </form>
+    </section>
+    <section>
+      <h2>Entrar</h2>
+      <form method="post" action="#">
+        <p>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </p>
+        <p>
+          <label for="senha">Senha</label>
+          <input id="senha" name="senha" type="password" autocomplete="current-password" required>
+        </p>
+        <button type="submit">Entrar</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 TaskFlow. Projeto de aprendizagem.</p>
+    <nav aria-label="Rodapé">
+      <a href="#">Privacidade</a>
+      <a href="#">Termos</a>
+      <a href="#">Contactos</a>
+    </nav>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

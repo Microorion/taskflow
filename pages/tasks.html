@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow — Tarefas</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header>
+    <p><strong>TaskFlow</strong></p>
+    <nav aria-label="Principal">
+      <a href="../index.html">Início</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="tasks.html">Tarefas</a>
+      <a href="task-form.html">Nova Tarefa</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Tarefas</h1>
+    <section>
+      <h2>Filtrar tarefas</h2>
+      <form method="get" action="#">
+        <p>
+          <label for="pesquisa">Pesquisar</label>
+          <input id="pesquisa" name="pesquisa" type="search">
+        </p>
+        <p>
+          <label for="estado-filtro">Estado</label>
+          <select id="estado-filtro" name="estado">
+            <option value="">Todos</option>
+            <option value="pendente">Pendente</option>
+            <option value="em-curso">Em curso</option>
+            <option value="concluida">Concluída</option>
+          </select>
+        </p>
+        <button type="submit">Filtrar</button>
+      </form>
+    </section>
+    <section>
+      <h2>Lista de tarefas</h2>
+      <table>
+        <caption>Tarefas registadas no TaskFlow</caption>
+        <thead>
+          <tr>
+            <th scope="col">Título</th>
+            <th scope="col">Prioridade</th>
+            <th scope="col">Estado</th>
+            <th scope="col">Prazo</th>
+            <th scope="col">Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Preparar apresentação do projeto</td>
+            <td>Alta</td>
+            <td>Em curso</td>
+            <td><time datetime="2026-12-23">23 de dezembro de 2026</time></td>
+            <td><a href="task-detail.html">Ver</a> <a href="task-form.html">Editar</a></td>
+          </tr>
+          <tr>
+            <td>Rever apontamentos de HTML</td>
+            <td>Média</td>
+            <td>Pendente</td>
+            <td><time datetime="2026-12-27">27 de dezembro de 2026</time></td>
+            <td><a href="task-detail.html">Ver</a> <a href="task-form.html">Editar</a></td>
+          </tr>
+          <tr>
+            <td>Enviar relatório semanal</td>
+            <td>Média</td>
+            <td>Concluída</td>
+            <td><time datetime="2026-12-19">19 de dezembro de 2026</time></td>
+            <td><a href="task-detail.html">Ver</a> <a href="task-form.html">Editar</a></td>
+          </tr>
+          <tr>
+            <td>Organizar ficheiros do curso</td>
+            <td>Baixa</td>
+            <td>Pendente</td>
+            <td><time datetime="2026-12-30">30 de dezembro de 2026</time></td>
+            <td><a href="task-detail.html">Ver</a> <a href="task-form.html">Editar</a></td>
+          </tr>
+          <tr>
+            <td>Marcar reunião de equipa</td>
+            <td>Alta</td>
+            <td>Pendente</td>
+            <td><time datetime="2026-12-22">22 de dezembro de 2026</time></td>
+            <td><a href="task-detail.html">Ver</a> <a href="task-form.html">Editar</a></td>
+          </tr>
+          <tr>
+            <td>Atualizar lista de contactos</td>
+            <td>Baixa</td>
+            <td>Concluída</td>
+            <td><time datetime="2026-12-18">18 de dezembro de 2026</time></td>
+            <td><a href="task-detail.html">Ver</a> <a href="task-form.html">Editar</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Total: 6 tarefas. Página 1 de 1.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 TaskFlow. Projeto de aprendizagem.</p>
+    <nav aria-label="Rodapé">
+      <a href="#">Privacidade</a>
+      <a href="#">Termos</a>
+      <a href="#">Contactos</a>
+    </nav>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
